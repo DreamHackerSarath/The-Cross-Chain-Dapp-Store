@@ -1,0 +1,39 @@
+{
+  "name": "evm-dapp-store",
+  "version": "1.0.0",
+  "description": "Cross-chain EVM Dapp Store with $1 listing fee and 10% commission",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy-all-chains": "hardhat run scripts/deploy-all-chains.js",
+    "deploy-many": "hardhat run scripts/deploy-many.js",
+    "test": "hardhat test"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@radix-ui/react-select": "latest",
+    "@radix-ui/react-tabs": "latest",
+    "@rainbow-me/rainbowkit": "latest",
+    "@tanstack/react-query": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.3.1",
+    "lucide-react": "^0.454.0",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7",
+    "tw-animate-css": "latest",
+    "typescript": "latest",
+    "viem": "latest",
+    "wagmi": "latest"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^24",
+    "hardhat": "^2.19.0",
+    "postcss": "^8.5",
+    "typescript": "^5"
+  }
+}
